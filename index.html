@@ -354,12 +354,9 @@
     <!-- CONTENU PRINCIPAL DES 5 ONGLETS -->
     <main id="main-tabs-container" class="flex-1 px-4 py-5 space-y-6">
 
-      <!-- ========================================================= -->
-      <!-- ONGLET 1 : BILAN QUOTIDIEN & COHÉRENCE CARDIAQUE          -->
-      <!-- ========================================================= -->
+      <!-- ONGLET 1 : BILAN QUOTIDIEN & COHÉRENCE CARDIAQUE -->
       <section id="tab-bilan" class="space-y-6 animate-fade">
 
-        <!-- Carte d'accueil + Rappel doux hydratation & collation -->
         <div class="apothecary-card p-4 sm:p-5 relative overflow-hidden">
           <div class="flex items-start justify-between gap-4">
             <div class="space-y-1.5">
@@ -382,7 +379,6 @@
             </svg>
           </div>
 
-          <!-- Rappel doux hydratation & collation -->
           <div class="mt-3.5 p-3 rounded-[8px] bg-sage-tint/80 border border-sage/30 flex items-center gap-3 text-xs text-sage-dark">
             <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
@@ -461,7 +457,7 @@
 
         <div class="double-rule"></div>
 
-        <!-- 2. FORMULAIRE BILAN DU JOUR (VERSION DÉTAILLÉE) -->
+        <!-- 2. FORMULAIRE BILAN DU JOUR -->
         <div class="apothecary-card p-4 sm:p-5 space-y-5">
           <div class="flex items-center justify-between border-b border-hairline pb-3">
             <div>
@@ -658,6 +654,27 @@
               Lancer le minuteur guidé « Fausse inspiration » (3 min)
             </button>
           </div>
+
+          <div class="rounded-[8px] bg-parchment border border-borderline p-3.5 space-y-3">
+            <h3 class="font-editorial text-lg font-bold text-sepia">3 Petits Exercices Doux d’Éveil Périnéal</h3>
+            <div class="space-y-2.5 text-xs">
+              <div class="p-3 rounded-[8px] bg-stone/70 border border-borderline">
+                <div class="font-bold text-terracotta-dark">1. « La fermeture éclair » (Éveil doux sur l’expiration)</div>
+                <p class="text-sepia mt-1 leading-relaxed">À l’inspiration, relâchez le ventre et le périnée. Dès le début de l’expiration lente, imaginez remonter une fermeture éclair de l’arrière (anus) vers l’avant (vagin, urètre) sans serrer les fessiers ni les cuisses (5 répétitions, 1 à 2x/jour).</p>
+              </div>
+              <div class="p-3 rounded-[8px] bg-stone/70 border border-borderline">
+                <div class="font-bold text-sage-dark">2. « La décharge du soir » (Bassin surélevé)</div>
+                <p class="text-sepia mt-1 leading-relaxed">Allongez-vous avec un coussin ferme sous le bassin pour décharger la gravité sur le petit bassin. Pratiquez 3 à 5 cycles de fausse inspiration thoracique en douceur.</p>
+              </div>
+              <div class="p-3 rounded-[8px] bg-stone/70 border border-borderline">
+                <div class="font-bold text-sepia">3. « Le verrouillage réflexe avant l’effort » (Le Knack)</div>
+                <p class="text-sepia mt-1 leading-relaxed">Avant de tousser, éternuer, rire ou soulever bébé, engagez doucement le périnée vers le haut <strong>une fraction de seconde avant</strong> l’effort, et expirez pendant que vous soulevez.</p>
+              </div>
+            </div>
+            <div class="p-3 rounded-[8px] bg-ochre-tint border border-ochre/40 text-xs text-sepia leading-relaxed">
+              <strong>Précautions :</strong> Ne poussez jamais vers le bas. Après une <strong>césarienne</strong>, attendez la fermeture cutanée complète (environ 3 semaines) avant la fausse inspiration. Évitez l’apnée hypopressive en cas d’HTA non équilibrée ou de nouvelle grossesse.
+            </div>
+          </div>
         </div>
 
         <div class="apothecary-card p-4 sm:p-5 space-y-4">
@@ -815,6 +832,40 @@
           </div>
         </div>
 
+        <div class="apothecary-card p-4 sm:p-5 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <span class="kicker text-taupe">Atelier d’herboristerie</span>
+              <h2 class="font-editorial text-lg font-bold text-sepia">Studio Créatrice — Enrichir la base</h2>
+              <p class="text-xs text-taupe">Ajoutez vos propres plantes, protocoles homéopathiques ou soins.</p>
+            </div>
+            <button onclick="toggleStudioForm()" class="touch-target px-3 py-2 rounded-[8px] bg-terracotta-tint border border-terracotta/30 text-terracotta-dark text-xs font-semibold">+ Nouvelle fiche</button>
+          </div>
+          <div id="studio-form" class="hidden space-y-2.5 pt-3 border-t border-hairline">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <input id="st-name" type="text" placeholder="Nom (ex: Bourgeons de Cassis)" class="touch-target px-3 py-2 rounded-[8px] bg-cotton border border-borderline text-xs text-sepia" />
+              <input id="st-latin" type="text" placeholder="Nom latin / Dilution" class="touch-target px-3 py-2 rounded-[8px] bg-cotton border border-borderline text-xs text-sepia" />
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <select id="st-cat" class="touch-target px-3 py-2 rounded-[8px] bg-cotton border border-borderline text-xs text-sepia">
+                <option value="plantes">Plantes & Tisanes</option>
+                <option value="fleurs">Fleurs de Bach</option>
+                <option value="micronutrition">Micronutrition & Assiette</option>
+                <option value="homeopathie">Homéopathie</option>
+                <option value="soins">Soins Corporels & Périnée</option>
+              </select>
+              <select id="st-bf" class="touch-target px-3 py-2 rounded-[8px] bg-cotton border border-borderline text-xs text-sepia">
+                <option value="compatible">Compatible allaitement</option>
+                <option value="precaution">Avec précaution</option>
+                <option value="eviter">À éviter pendant l’allaitement</option>
+              </select>
+            </div>
+            <input id="st-dosage" type="text" placeholder="Posologie & Galénique précise" class="w-full touch-target px-3 py-2 rounded-[8px] bg-cotton border border-borderline text-xs text-sepia" />
+            <textarea id="st-mechanism" rows="2" placeholder="Bienfaits ciblés & précautions d’emploi" class="w-full px-3 py-2 rounded-[8px] bg-cotton border border-borderline text-xs text-sepia"></textarea>
+            <button onclick="saveCustomRemedy()" class="w-full touch-target py-2.5 rounded-[8px] bg-terracotta text-parchment text-xs font-semibold hover:bg-terracotta-dark transition">Enregistrer dans le répertoire</button>
+          </div>
+        </div>
+
         <div class="apothecary-inset p-4 sm:p-5 space-y-3">
           <div class="flex items-center gap-3">
             <div class="w-12 h-12 rounded-[8px] bg-terracotta text-parchment flex items-center justify-center font-editorial font-bold text-xl shrink-0">MV</div>
@@ -825,11 +876,25 @@
             </div>
           </div>
           <p class="text-xs text-sepia leading-relaxed">
-            « J’ai imaginé <strong>Mois d’Or</strong> pour offrir aux jeunes mères un espace doux, fiable et respectueux de leur physiologie comme de leur intimité. »
+            « J’ai imaginé <strong>Mois d’Or</strong> pour offrir aux jeunes mères un espace doux, fiable et respectueux de leur physiologie comme de leur intimité. Loin des injonctions et des algorithmes intrusifs, cette application rassemble les savoirs de l’herboristerie traditionnelle, de la micronutrition, de l’homéopathie, des Fleurs de Bach, de l’alimentation chaude, de la respiration hypopressive et des soins corporels post-nataux pour honorer ce 4e trimestre si précieux. »
           </p>
+          <div class="flex flex-wrap items-center gap-2 pt-1">
+            <a href="https://www.madeleine-yogabienetre.com" target="_blank" rel="noopener noreferrer" class="touch-target px-4 py-2 rounded-[8px] bg-parchment border border-borderline text-xs font-semibold text-terracotta-dark hover:bg-terracotta-tint transition flex items-center">
+              www.madeleine-yogabienetre.com
+            </a>
+          </div>
           <div class="mt-3 pt-3 border-t border-borderline text-[11.5px] text-taupe leading-relaxed space-y-1.5">
-            <p class="font-semibold text-sepia">Information santé & Confidentialité</p>
-            <p>Application éducative et de bien-être complémentaire ; ne remplace pas l’avis d’une sage-femme, d’un médecin ou d’un pharmacien. Données stockées uniquement en local.</p>
+            <p class="font-semibold text-sepia">Pour aller plus loin — Ressources de référence</p>
+            <ul class="list-disc pl-4 space-y-0.5">
+              <li><strong>Heng Ou</strong> — <em>The First Forty Days</em></li>
+              <li><strong>Julia Simon</strong> — <em>Bien vivre le quatrième trimestre au naturel</em></li>
+              <li><strong>Danièle Festy</strong> — <em>Ma bible des huiles essentielles</em></li>
+              <li><strong>Sabrina Herber & Éliane Zimmermann</strong> — <em>Aromathérapie pour les enfants</em></li>
+            </ul>
+          </div>
+          <div class="mt-3 pt-3 border-t border-borderline text-[11.5px] text-taupe leading-relaxed space-y-1.5">
+            <p class="font-semibold text-sepia">Information santé & Confidentialité (Conforme Google Play)</p>
+            <p>Cette application a une vocation éducative et de bien-être complémentaire. Elle ne constitue pas un dispositif médical et ne remplace jamais l’avis d’une sage-femme, d’un médecin ou d’un pharmacien. Données stockées uniquement dans la mémoire locale de votre appareil.</p>
           </div>
         </div>
       </section>
@@ -878,243 +943,79 @@
     const NOTE_PRECAUTION = "\n\nRepère informatif de bien-être : vérifiez toujours la compatibilité avec votre allaitement, la présence du nouveau-né et votre situation personnelle auprès de votre sage-femme, de votre pharmacien ou de votre médecin.";
     const WELCOME_KEY = 'moisdor_welcome_seen_v1';
 
-    function openWelcomeModal() {
-      const m = document.getElementById('welcome-modal');
-      if (m) m.classList.remove('hidden');
-    }
+    function openWelcomeModal() { const m = document.getElementById('welcome-modal'); if (m) m.classList.remove('hidden'); }
+    function closeWelcomeModal() { const m = document.getElementById('welcome-modal'); if (m) m.classList.add('hidden'); try { localStorage.setItem(WELCOME_KEY, '1'); } catch (e) {} }
+    function maybeShowWelcomeOnFirstVisit() { try { if (!localStorage.getItem(WELCOME_KEY)) openWelcomeModal(); } catch (e) { openWelcomeModal(); } }
 
-    function closeWelcomeModal() {
-      const m = document.getElementById('welcome-modal');
-      if (m) m.classList.add('hidden');
-      try { localStorage.setItem(WELCOME_KEY, '1'); } catch (e) {}
-    }
-
-    function maybeShowWelcomeOnFirstVisit() {
-      try {
-        if (!localStorage.getItem(WELCOME_KEY)) openWelcomeModal();
-      } catch (e) {
-        openWelcomeModal();
-      }
-    }
-
-    // =========================================================================
-    // 1. BASE DE CONNAISSANCES
-    // =========================================================================
     const BASE_REMEDIES = [
-      {
-        id: 'tisane_postpartum_complete',
-        name: 'La Tisane complète du Post-Partum',
-        latin: 'Alchémille, Aubépine, Passiflore, Ortie & Framboisier',
-        category: 'plantes',
-        part: 'Synergie de 5 plantes séchées',
-        galenic: 'Infusion aqueuse quotidienne',
-        breastfeedingStatus: 'compatible',
-        dosage: 'Repère traditionnel (pour 150 g — environ 2 tasses/jour pendant 10 jours) :\n• Alchémille : 20 g • Aubépine : 30 g • Passiflore : 20 g • Ortie : 50 g • Framboisier : 30 g.' + NOTE_PRECAUTION,
-        mechanism: 'Reminéralisation, tonus utérin doux, soutien de la lactation et apaisement du système nerveux.',
-        precautions: 'Vérifier la compatibilité individuelle avec votre traitement éventuel.',
-        buyGuide: { where: 'Syndicat SIMPLES, Herboristerie de Paris ou magasin Bio', criteria: ['Plantes sèches entières Bio'] },
-        contraTags: []
-      },
-      {
-        id: 'ortie',
-        name: 'Ortie piquante (Feuilles)',
-        latin: 'Urtica dioica L.',
-        category: 'plantes',
-        part: 'Feuilles séchées',
-        galenic: 'Infusion aqueuse concentrée',
-        breastfeedingStatus: 'compatible',
-        dosage: '2 c. à soupe de feuilles séchées pour 500 ml d’eau frémissante, infuser 15 min à couvert.' + NOTE_PRECAUTION,
-        mechanism: 'Minéraux biodisponibles (fer végétal, silice, calcium, magnésium).',
-        precautions: 'Associer à une source de vitamine C pour l’absorption du fer.',
-        buyGuide: { where: 'Syndicat SIMPLES ou magasin Bio', criteria: ['Feuilles entières Bio'] },
-        contraTags: []
-      },
-      {
-        id: 'framboisier',
-        name: 'Framboisier (Feuilles)',
-        latin: 'Rubus idaeus L.',
-        category: 'plantes',
-        part: 'Feuilles séchées',
-        galenic: 'Infusion aqueuse',
-        breastfeedingStatus: 'compatible',
-        dosage: '1 c. à soupe par tasse, 2 à 3 tasses/jour.' + NOTE_PRECAUTION,
-        mechanism: 'Tonique utérin doux.',
-        precautions: 'Compatible avec l’allaitement.',
-        buyGuide: { where: 'Herboristerie ou magasin Bio', criteria: ['Feuilles Bio'] },
-        contraTags: []
-      },
-      {
-        id: 'achillee',
-        name: 'Achillée millefeuille',
-        latin: 'Achillea millefolium L.',
-        category: 'plantes',
-        part: 'Sommité fleurie',
-        galenic: 'Infusion courte',
-        breastfeedingStatus: 'precaution',
-        dosage: '1 c. à soupe rase pour 250 ml, cure courte (5 à 7 jours).' + NOTE_PRECAUTION,
-        mechanism: 'Antispasmodique utérine traditionnelle.',
-        precautions: 'Éviter en cas d’antécédents hormonodépendants.',
-        buyGuide: { where: 'Herboristerie', criteria: ['Bio'] },
-        contraTags: ['hormono']
-      },
-      {
-        id: 'melisse',
-        name: 'Mélisse officinale & Passiflore',
-        latin: 'Melissa officinalis & Passiflora incarnata',
-        category: 'plantes',
-        part: 'Feuilles & fleurs',
-        galenic: 'Infusion',
-        breastfeedingStatus: 'compatible',
-        dosage: '1 c. à soupe par tasse le soir.' + NOTE_PRECAUTION,
-        mechanism: 'Apaisement nerveux et sommeil.',
-        precautions: 'Bonne sécurité d’emploi.',
-        buyGuide: { where: 'Magasin Bio', criteria: ['Bio'] },
-        contraTags: []
-      },
-      {
-        id: 'fenouil',
-        name: 'Fenouil doux (Graines)',
-        latin: 'Foeniculum vulgare Mill.',
-        category: 'plantes',
-        part: 'Graines',
-        galenic: 'Infusion',
-        breastfeedingStatus: 'compatible',
-        dosage: '1 c. à café écrasée par tasse.' + NOTE_PRECAUTION,
-        mechanism: 'Galactogène traditionnel et confort digestif.',
-        precautions: 'À éviter en cas d’antécédents hormonodépendants.',
-        buyGuide: { where: 'Magasin Bio', criteria: ['Bio'] },
-        contraTags: ['hormono']
-      },
-      {
-        id: 'fleurs_bach_postpartum',
-        name: 'Fleurs de Bach du Post-Partum',
-        latin: 'Star of Bethlehem, Walnut, Elm, Larch, Red Chestnut',
-        category: 'fleurs',
-        part: 'Élixirs sans alcool',
-        galenic: 'Gouttes orales',
-        breastfeedingStatus: 'compatible',
-        dosage: '2 gouttes par élixir (sans alcool), 4 fois/jour.' + NOTE_PRECAUTION,
-        mechanism: 'Accompagnement émotionnel doux.',
-        precautions: 'Préférer sans alcool.',
-        buyGuide: { where: 'Pharmacie / Bio', criteria: ['Sans alcool'] },
-        contraTags: []
-      },
-      {
-        id: 'magnesium',
-        name: 'Magnésium bisglycinate + B6',
-        latin: 'Bisglycinate de magnésium',
-        category: 'micronutrition',
-        part: 'Magnésium chélaté',
-        galenic: 'Gélules',
-        breastfeedingStatus: 'compatible',
-        dosage: '200 à 300 mg/jour au repas.',
-        mechanism: 'Détente neuro-musculaire et fatigue.',
-        precautions: 'Très bonne tolérance digestive.',
-        buyGuide: { where: 'Nutrixeal / Dynveo', criteria: ['Sans additifs'] },
-        contraTags: []
-      },
-      {
-        id: 'quinton_iso',
-        name: 'Plasma marin isotonique (Quinton 9 ‰)',
-        latin: 'Aqua marina',
-        category: 'micronutrition',
-        part: 'Ampoules isotoniques',
-        galenic: 'Voie orale',
-        breastfeedingStatus: 'compatible',
-        dosage: '1 à 2 ampoules ISOTONIQUES/jour.',
-        mechanism: 'Minéraux biodisponibles.',
-        precautions: 'Toujours privilégier l’isotonique en cas d’HTA.',
-        buyGuide: { where: 'Laboratoires Quinton', criteria: ['Isotonique 9 ‰'] },
-        contraTags: []
-      },
-      {
-        id: 'fer_bisglycinate',
-        name: 'Fer bisglycinate + Vitamine C',
-        latin: 'Bisglycinate ferreux',
-        category: 'micronutrition',
-        part: 'Fer chélaté',
-        galenic: 'Gélules',
-        breastfeedingStatus: 'compatible',
-        dosage: '14 à 28 mg/jour selon bilan ferritine.',
-        mechanism: 'Reconstitue les réserves en fer.',
-        precautions: 'À distance du thé/café.',
-        buyGuide: { where: 'Nutrixeal / Dynveo', criteria: ['Bisglycinate'] },
-        contraTags: []
-      },
-      {
-        id: 'tartare_algues',
-        name: 'Tartare d’algues doux (30 %)',
-        latin: 'Dulse, Laitue de mer, Wakamé',
-        category: 'micronutrition',
-        part: 'Condiment frais',
-        galenic: 'Alimentaire',
-        breastfeedingStatus: 'compatible',
-        dosage: '1 petite c. à café rase/jour.',
-        mechanism: 'Iode naturel doux.',
-        precautions: 'Avis médical si trouble thyroïdien.',
-        buyGuide: { where: 'Magasin Bio', criteria: ['Sans kombu'] },
-        contraTags: ['thyroide']
-      },
-      {
-        id: 'homeo_allaitement',
-        name: 'Homéopathie Allaitement',
-        latin: 'Ricinus, Apis, Bryonia, Phytolacca',
-        category: 'homeopathie',
-        part: 'Granules',
-        galenic: 'Sublingual',
-        breastfeedingStatus: 'compatible',
-        dosage: 'Selon indication (ex. Apis/Bryonia en cas de tension).' + NOTE_PRECAUTION,
-        mechanism: 'Confort mammaire d’appoint.',
-        precautions: 'Consulter si fièvre > 38 °C.',
-        buyGuide: { where: 'Pharmacie', criteria: ['Tubes granules'] },
-        contraTags: []
-      },
-      {
-        id: 'soin_perinee_hypo',
-        name: 'Exercices doux du Périnée & Respiration Hypopressive',
-        latin: 'Fausse inspiration thoracique',
-        category: 'soins',
-        part: 'Diaphragme & transverse',
-        galenic: '5 min/jour',
-        breastfeedingStatus: 'compatible',
-        dosage: '3 à 5 cycles doux allongée.',
-        mechanism: 'Décharge du petit bassin.',
-        precautions: 'Éviter l’apnée si HTA non contrôlée.',
-        buyGuide: { where: 'À la maison', criteria: ['Vessie vide'] },
-        contraTags: ['hta']
-      }
+      { id: 'tisane_postpartum_complete', name: 'La Tisane complète du Post-Partum', latin: 'Alchémille, Aubépine, Passiflore, Ortie & Framboisier', category: 'plantes', part: 'Synergie de 5 plantes séchées', galenic: 'Infusion aqueuse quotidienne', breastfeedingStatus: 'compatible', dosage: 'Repère traditionnel (pour 150 g — environ 2 tasses/jour pendant 10 jours) :\n• Alchémille : 20 g • Aubépine : 30 g • Passiflore : 20 g • Ortie : 50 g • Framboisier : 30 g.' + NOTE_PRECAUTION, mechanism: 'Reminéralisation, tonus utérin doux, soutien de la lactation et apaisement du système nerveux.', precautions: 'Vérifier la compatibilité individuelle avec votre traitement éventuel.', buyGuide: { where: 'Syndicat SIMPLES, Herboristerie de Paris ou magasin Bio', criteria: ['Plantes sèches entières Bio'] }, contraTags: [] },
+      { id: 'tisane_tranchees_synergie', name: 'Tisane apaisante des Tranchées (Matricaire, Lavande & Alchémille)', latin: 'Matricaria chamomilla, Lavandula angustifolia & Alchemilla vulgaris', category: 'plantes', part: 'Fleurs et parties aériennes fleuries', galenic: 'Infusion aqueuse courte', breastfeedingStatus: 'compatible', dosage: '1 c. à soupe de chaque plante dans 750 ml d’eau froide, porter à ébullition, infuser 10 min à couvert.' + NOTE_PRECAUTION, mechanism: 'Antispasmodique doux et tonus pelvien.', precautions: 'Prudence en cas d’allergie aux Astéracées.', buyGuide: { where: 'Syndicat SIMPLES ou magasin Bio', criteria: ['Fleurs Bio'] }, contraTags: [] },
+      { id: 'tisane_lactation_carminative', name: 'Tisane Lactation & Confort digestif (Fenouil, Anis & Coriandre)', latin: 'Foeniculum vulgare, Pimpinella anisum & Coriandrum sativum', category: 'plantes', part: 'Graines', galenic: 'Décoction légère / Infusion', breastfeedingStatus: 'compatible', dosage: '1 c. à café de chaque graine dans 750 ml d’eau froide.' + NOTE_PRECAUTION, mechanism: 'Galactogène douce et carminative.', precautions: 'Éviter en cas d’antécédents hormonodépendants.', buyGuide: { where: 'Magasin Bio', criteria: ['Graines Bio'] }, contraTags: ['hormono'] },
+      { id: 'ortie', name: 'Ortie piquante (Feuilles)', latin: 'Urtica dioica L.', category: 'plantes', part: 'Feuilles séchées', galenic: 'Infusion aqueuse concentrée', breastfeedingStatus: 'compatible', dosage: '2 c. à soupe pour 500 ml, infuser 15 min.' + NOTE_PRECAUTION, mechanism: 'Fer végétal, silice, calcium, magnésium.', precautions: 'Associer à de la vitamine C.', buyGuide: { where: 'Syndicat SIMPLES ou magasin Bio', criteria: ['Feuilles Bio'] }, contraTags: [] },
+      { id: 'framboisier', name: 'Framboisier (Feuilles)', latin: 'Rubus idaeus L.', category: 'plantes', part: 'Feuilles séchées', galenic: 'Infusion', breastfeedingStatus: 'compatible', dosage: '1 c. à soupe par tasse, 2 à 3 tasses/jour.' + NOTE_PRECAUTION, mechanism: 'Tonique utérin doux.', precautions: 'Compatible allaitement.', buyGuide: { where: 'Herboristerie', criteria: ['Bio'] }, contraTags: [] },
+      { id: 'achillee', name: 'Achillée millefeuille', latin: 'Achillea millefolium L.', category: 'plantes', part: 'Sommité fleurie', galenic: 'Infusion courte', breastfeedingStatus: 'precaution', dosage: '1 c. à soupe rase pour 250 ml (5–7 jours).' + NOTE_PRECAUTION, mechanism: 'Antispasmodique utérine.', precautions: 'Éviter si hormonodépendant.', buyGuide: { where: 'Herboristerie', criteria: ['Bio'] }, contraTags: ['hormono'] },
+      { id: 'melisse', name: 'Mélisse officinale & Passiflore', latin: 'Melissa officinalis & Passiflora incarnata', category: 'plantes', part: 'Feuilles & fleurs', galenic: 'Infusion', breastfeedingStatus: 'compatible', dosage: '1 c. à soupe par tasse le soir.' + NOTE_PRECAUTION, mechanism: 'Apaisement nerveux.', precautions: 'Bonne tolérance.', buyGuide: { where: 'Magasin Bio', criteria: ['Bio'] }, contraTags: [] },
+      { id: 'fenouil', name: 'Fenouil doux (Graines)', latin: 'Foeniculum vulgare Mill.', category: 'plantes', part: 'Graines', galenic: 'Infusion', breastfeedingStatus: 'compatible', dosage: '1 c. à café écrasée par tasse.' + NOTE_PRECAUTION, mechanism: 'Galactogène traditionnel.', precautions: 'Éviter si hormonodépendant.', buyGuide: { where: 'Magasin Bio', criteria: ['Bio'] }, contraTags: ['hormono'] },
+      { id: 'galega', name: 'Galéga officinal', latin: 'Galega officinalis L.', category: 'plantes', part: 'Sommités fleuries', galenic: 'Infusion courte', breastfeedingStatus: 'compatible', dosage: '1 c. à café pour 250 ml (jusqu’à 5 jours).' + NOTE_PRECAUTION, mechanism: 'Galactogène traditionnel.', precautions: 'Lot contrôlé.', buyGuide: { where: 'Pharmacie / Herboristerie', criteria: ['Lot contrôlé'] }, contraTags: [] },
+      { id: 'ashwagandha', name: 'Ashwagandha', latin: 'Withania somnifera', category: 'plantes', part: 'Racines', galenic: 'Gélules sans alcool', breastfeedingStatus: 'precaution', dosage: 'Forme sèche sans alcool, avis médical si thyroïde.' + NOTE_PRECAUTION, mechanism: 'Adaptogène fatigue & stress.', precautions: 'Avis médical si hyperthyroïdie.', buyGuide: { where: 'Nutrixeal / Dynveo', criteria: ['Sans alcool'] }, contraTags: ['thyroide'] },
+      { id: 'sauge', name: 'Sauge officinale', latin: 'Salvia officinalis L.', category: 'plantes', part: 'Feuilles', galenic: 'Infusion courte', breastfeedingStatus: 'eviter', dosage: 'À éviter pendant l’allaitement actif.' + NOTE_PRECAUTION, mechanism: 'Anti-galactogène.', precautions: 'Contre-indiquée en allaitement.', buyGuide: { where: 'Pharmacie', criteria: ['Bio'] }, contraTags: ['allaitement', 'hormono'] },
+      { id: 'fleurs_bach_postpartum', name: 'Fleurs de Bach du Post-Partum', latin: 'Star of Bethlehem, Walnut, Mustard, Elm, Larch, Red Chestnut, Olive', category: 'fleurs', part: 'Élixirs sans alcool', galenic: 'Gouttes orales', breastfeedingStatus: 'compatible', dosage: '2 gouttes par élixir sans alcool, 4x/jour.' + NOTE_PRECAUTION, mechanism: 'Émotions & transition.', precautions: 'Sans alcool.', buyGuide: { where: 'Deva / Biofloral', criteria: ['Sans alcool'] }, contraTags: [] },
+      { id: 'tartare_algues', name: 'Tartare d’algues doux (30 %)', latin: 'Dulse, Laitue de mer, Wakamé', category: 'micronutrition', part: 'Condiment frais', galenic: 'Alimentaire', breastfeedingStatus: 'compatible', dosage: '1 petite c. à café rase/jour.' + NOTE_PRECAUTION, mechanism: 'Iode naturel doux.', precautions: 'Avis médical si thyroïde.', buyGuide: { where: 'Magasin Bio', criteria: ['Sans kombu'] }, contraTags: ['thyroide'] },
+      { id: 'magnesium', name: 'Magnésium bisglycinate + B6', latin: 'Bisglycinate de magnésium', category: 'micronutrition', part: 'Magnésium chélaté', galenic: 'Gélules', breastfeedingStatus: 'compatible', dosage: '200–300 mg/jour au repas.', mechanism: 'Détente neuro-musculaire.', precautions: 'Doux digestivement.', buyGuide: { where: 'Nutrixeal / Dynveo', criteria: ['Bisglycinate'] }, contraTags: [] },
+      { id: 'quinton_iso', name: 'Plasma marin isotonique (Quinton 9 ‰)', latin: 'Aqua marina', category: 'micronutrition', part: 'Ampoules isotoniques', galenic: 'Voie orale', breastfeedingStatus: 'compatible', dosage: '1–2 ampoules ISOTONIQUES/jour.', mechanism: 'Minéraux biodisponibles.', precautions: 'Forme isotonique si HTA.', buyGuide: { where: 'Quinton', criteria: ['9 ‰'] }, contraTags: [] },
+      { id: 'fer_bisglycinate', name: 'Fer bisglycinate + Vitamine C', latin: 'Bisglycinate ferreux', category: 'micronutrition', part: 'Fer chélaté', galenic: 'Gélules', breastfeedingStatus: 'compatible', dosage: '14–28 mg/jour selon ferritine.', mechanism: 'Réserves en fer.', precautions: 'À distance du thé/café.', buyGuide: { where: 'Nutrixeal / Dynveo', criteria: ['Bisglycinate'] }, contraTags: [] },
+      { id: 'omega3', name: 'Oméga-3 EPA / DHA purifiés', latin: 'EPA / DHA', category: 'micronutrition', part: 'Huile purifiée', galenic: 'Capsules', breastfeedingStatus: 'compatible', dosage: '250–500 mg/jour au repas.', mechanism: 'Équilibre émotionnel & DHA.', precautions: 'Avis si anticoagulant.', buyGuide: { where: 'Nutrixeal / Dynveo', criteria: ['TOTOX < 10'] }, contraTags: ['anticoag'] },
+      { id: 'selenium_zinc', name: 'Sélénium (Noix du Brésil) & Zinc', latin: 'Bertholletia excelsa & Cucurbita pepo', category: 'micronutrition', part: 'Oléagineux & graines', galenic: 'Alimentaire', breastfeedingStatus: 'compatible', dosage: '1–2 noix du Brésil/jour + graines de courge.', mechanism: 'Thyroïde & cicatrisation.', precautions: 'Espacer du Lévothyrox.', buyGuide: { where: 'Magasin Bio', criteria: ['Bio'] }, contraTags: [] },
+      { id: 'homeo_hemorragie', name: 'Homéopathie Pertes sanguines & Fatigue', latin: 'China rubra, Arnica, Kalium phos., Phos. acidum', category: 'homeopathie', part: 'Granules / doses', galenic: 'Sublingual', breastfeedingStatus: 'compatible', dosage: 'Arnica 15/30 CH, China 9/15 CH, Kalium phos. 15 CH.' + NOTE_PRECAUTION, mechanism: 'Récupération vasculaire & nerveuse.', precautions: 'À distance des repas.', buyGuide: { where: 'Pharmacie', criteria: ['Tubes granules'] }, contraTags: [] },
+      { id: 'homeo_tranchees', name: 'Homéopathie Tranchées', latin: 'Colocynthis, Magnesia phos., Caulophyllum 9 CH', category: 'homeopathie', part: 'Granules', galenic: 'Sublingual', breastfeedingStatus: 'compatible', dosage: 'Colocynthis 9 CH, Magnesia phos. 9/15 CH, Caulophyllum 9 CH.' + NOTE_PRECAUTION, mechanism: 'Douleurs spasmodiques utérines.', precautions: 'Consulter si fièvre.', buyGuide: { where: 'Pharmacie', criteria: ['9 CH'] }, contraTags: [] },
+      { id: 'homeo_cicatrice_perinee', name: 'Homéopathie Déchirure, Épisiotomie & Césarienne', latin: 'Staphysagria 9 CH, Bellis perennis 9 CH, Apis 15 CH', category: 'homeopathie', part: 'Granules', galenic: 'Sublingual', breastfeedingStatus: 'compatible', dosage: 'Staphysagria 9 CH, Bellis perennis 9 CH, Apis 15 CH.' + NOTE_PRECAUTION, mechanism: 'Réparation tissulaire.', precautions: 'Surveillance locale.', buyGuide: { where: 'Pharmacie', criteria: ['Tubes granules'] }, contraTags: [] },
+      { id: 'homeo_allaitement', name: 'Homéopathie Allaitement', latin: 'Ricinus, Urtica urens, Graphites, Apis, Bryonia, Phytolacca', category: 'homeopathie', part: 'Granules', galenic: 'Sublingual', breastfeedingStatus: 'compatible', dosage: 'Selon crevasse, engorgement ou lactation.' + NOTE_PRECAUTION, mechanism: 'Confort mammaire.', precautions: 'Consulter si fièvre > 38 °C.', buyGuide: { where: 'Pharmacie', criteria: ['Dilutions exactes'] }, contraTags: [] },
+      { id: 'homeo_emotion', name: 'Baby-blues & Émotions (Homéopathie & Olfaction)', latin: 'Sepia, Actaea racemosa, Ignatia, Pulsatilla, Gelsemium', category: 'homeopathie', part: 'Granules & olfaction', galenic: 'Sublingual / olfaction', breastfeedingStatus: 'compatible', dosage: 'Sepia 9/15/30 CH, Ignatia 15 CH, Pulsatilla 15 CH.' + NOTE_PRECAUTION, mechanism: 'Fluctuations émotionnelles.', precautions: 'Consulter si > 2 semaines.', buyGuide: { where: 'Pharmacie', criteria: ['Tubes granules'] }, contraTags: [] },
+      { id: 'hemorroides_confort', name: 'Hémorroïdes & Confort veineux', latin: 'Aesculus 5 CH, Hamamelis 5 CH & Vigne rouge', category: 'homeopathie', part: 'Granules & tisane', galenic: 'Sublingual / infusion', breastfeedingStatus: 'compatible', dosage: 'Aesculus 5 CH + Hamamelis 5 CH + hydrolat d’Hamamélis.' + NOTE_PRECAUTION, mechanism: 'Confort veineux pelvien.', precautions: 'Sans menthe en allaitement.', buyGuide: { where: 'Pharmacie / Herboristerie', criteria: ['Sans alcool'] }, contraTags: [] },
+      { id: 'soin_perinee_hypo', name: 'Exercices doux du Périnée & Respiration Hypopressive', latin: 'Fausse inspiration thoracique', category: 'soins', part: 'Diaphragme & transverse', galenic: '5 min/jour', breastfeedingStatus: 'compatible', dosage: '3–5 cycles doux allongée.', mechanism: 'Décharge du petit bassin.', precautions: 'Éviter l’apnée si HTA.', buyGuide: { where: 'À la maison', criteria: ['Vessie vide'] }, contraTags: ['hta'] },
+      { id: 'soin_rebozo', name: 'Serrage du bassin & Soin Rebozo', latin: 'Foulard tissé', category: 'soins', part: 'Bassin', galenic: 'Auto-serrage / soin', breastfeedingStatus: 'compatible', dosage: '15–20 min/jour ou soin complet.', mechanism: 'Soutien ligamentaire.', precautions: 'Jamais douloureux.', buyGuide: { where: 'Praticienne Rebozo', criteria: ['Foulard tissé'] }, contraTags: [] },
+      { id: 'soin_massage', name: 'Massage post-natal enveloppant doux', latin: 'HV vierges Bio', category: 'soins', part: 'Corps entier', galenic: 'Soin', breastfeedingStatus: 'compatible', dosage: '3 massages dans le 1er mois.', mechanism: 'Ocytocine & détente.', precautions: 'Sans HE.', buyGuide: { where: 'Praticienne', criteria: ['Bio'] }, contraTags: [] },
+      { id: 'soin_osteo', name: 'Ostéopathie post-natale', latin: 'Approche tissulaire', galenic: 'Consultation', breastfeedingStatus: 'compatible', dosage: 'Entre 3 et 6 semaines.', mechanism: 'Mobilité bassin.', precautions: 'Spécialisé périnatalité.', buyGuide: { where: 'Cabinet', criteria: ['Douce'] }, contraTags: [] },
+      { id: 'soin_cesarienne', name: 'Protocole Cicatrice de Césarienne', latin: 'Calendula & Rose musquée', category: 'soins', part: 'Cicatrice', galenic: 'Soin local', breastfeedingStatus: 'compatible', dosage: 'Sèche jusqu’à fermeture, puis Calendula/Rose musquée.' + NOTE_PRECAUTION, mechanism: 'Assouplit les tissus.', precautions: 'Sans HE.', buyGuide: { where: 'Astérale / Oshadhi', criteria: ['1re pression'] }, contraTags: [] }
     ];
 
     const RECIPES_DATA = [
-      { id: 'bouillon_or', title: 'Bouillon d’or reminéralisant', prepTime: '10 min actives', benefit: 'Reconstruit les tissus et réchauffe la digestion.', ingredients: ['Bouillon d’os ou végétal ortie-algues', 'Gingembre, laurier, légumes racines'], steps: 'Mijoter à couvert puis filtrer. 1 à 2 bols chauds/jour.' },
-      { id: 'dahl_lentilles', title: 'Dahl doux de lentilles corail au curcuma', prepTime: '15 min', benefit: 'Fer végétal et protéines digestes.', ingredients: ['150 g lentilles corail', '200 ml lait de coco Bio', 'Curcuma, épinards, citron'], steps: 'Cuire 12 min à couvert puis ajouter épinards et citron.' }
+      { id: 'bouillon_or', title: 'Bouillon d’or reminéralisant (Os ou Végétal Ortie-Algues)', prepTime: '10 min actives', benefit: 'Reconstruit les tissus et réchauffe la digestion.', ingredients: ['Carcasse Bio ou ortie + wakamé', 'Gingembre, laurier, légumes racines'], steps: 'Mijoter à couvert puis filtrer. 1 à 2 bols chauds/jour.' },
+      { id: 'tartine_thyroide', title: 'Tartine Levain, Œuf mollet, Avocat & Tartare d’algues 30 %', prepTime: '7 min', benefit: 'Soutien thyroïdien complet dès le matin.', ingredients: ['Pain au levain', '1 œuf mollet', '1/2 avocat', 'Tartare d’algues 30 %', 'Graines de courge & noix du Brésil'], steps: 'Tartiner et parsemer.' },
+      { id: 'dahl_lentilles', title: 'Dahl doux de lentilles corail au curcuma', prepTime: '15 min', benefit: 'Fer végétal et protéines digestes.', ingredients: ['150 g lentilles corail', 'Lait de coco Bio', 'Curcuma, épinards, citron'], steps: 'Cuire 12 min puis ajouter épinards et citron.' },
+      { id: 'porridge_transit', title: 'Porridge chaud avoine, chia, pruneaux & cannelle', prepTime: '8 min', benefit: 'Transit doux.', ingredients: ['Flocons d’avoine', 'Chia/lin', 'Pruneaux', 'Cannelle & purée d’amandes'], steps: 'Cuire 5–6 min à feu doux.' },
+      { id: 'energy_balls', title: 'Bouchées d’énergie « Une seule main »', prepTime: '10 min', benefit: 'Collation pendant la tétée.', ingredients: ['Dattes', 'Tahini', 'Avoine', 'Poudre d’ortie', 'Coco'], steps: 'Mixer et rouler.' },
+      { id: 'compote_epices', title: 'Compote chaude pommes-poires, gingembre & cardamome', prepTime: '12 min', benefit: 'Douceur digestive.', ingredients: ['Pommes & poires', 'Gingembre', 'Cardamome', 'Ghee/coco'], steps: 'Compoter 10–12 min.' },
+      { id: 'poelee_fer', title: 'Poêlée douce foies de volaille (ou boudin) aux pommes', prepTime: '12 min', benefit: 'Fer héminique.', ingredients: ['150 g foies Bio', '2 pommes', 'Échalote & persil'], steps: 'Saisir 4–5 min.' },
+      { id: 'bouillon_miso', title: 'Bouillon miso doux, wakamé, tofu soyeux & sésame', prepTime: '8 min', benefit: 'Réhydrate et soutient.', ingredients: ['Eau filtrée', 'Wakamé', 'Tofu soyeux', 'Miso blanc', 'Sésame'], steps: 'Délayer le miso hors du feu.' }
     ];
 
     const TIMELINE_STAGES = [
-      { range: [0, 10], label: 'Jours 1 à 10 — Le cocon', desc: 'Repos maximal, chaleur, peau à peau et premiers éveils doux.' },
-      { range: [11, 40], label: 'Jours 11 à 40 — Le Mois d’Or', desc: 'Reminéralisation, tisanes, bouillons, massages et Rebozo.' },
-      { range: [41, 75], label: 'Semaines 6 à 10 — Rééducation', desc: 'Visite post-natale, ostéopathie et rééducation périnéale.' },
-      { range: [76, 999], label: 'Mois 3 et au-delà — Énergie de fond', desc: 'Équilibre global et reprise progressive.' }
+      { range: [0, 10], label: 'Jours 1 à 10 — La chute hormonale & le cocon', desc: 'Repos horizontal maximal, peau à peau, bain enveloppé doux, tranchées.' },
+      { range: [11, 40], label: 'Jours 11 à 40 — Le Mois d’Or (Reconstruction)', desc: 'Reminéralisation, tisanes, bouillons, fer, Quinton, massages, Rebozo.' },
+      { range: [41, 75], label: 'Semaines 6 à 10 — Visite post-natale & Rééducation', desc: 'Bilan ostéo, rééducation périnéale et hypopressive.' },
+      { range: [76, 999], label: 'Mois 3 et au-delà — Énergie de fond & Équilibre', desc: 'Soutien thyroïdien, ferritine/TSH si besoin, reprise progressive.' }
     ];
 
     const PRACTITIONERS_GUIDE = [
-      { role: 'Sage-femme', when: 'Dès le retour à la maison', why: 'Suivi médical mère-bébé, cicatrisation et périnée.' },
-      { role: 'Consultante en lactation IBCLC', when: 'Douleur, crevasse ou doute', why: 'Prise du sein et confort d’allaitement.' },
-      { role: 'Ostéopathe périnatal', when: '3 à 6 semaines', why: 'Mobilité du bassin et du diaphragme.' }
+      { role: 'La Sage-femme (PRADO & Rééducation)', when: 'Dès le retour à la maison', why: 'Suivi médical, cicatrisation, bilan sanguin et périnée.' },
+      { role: 'La Consultante en lactation IBCLC', when: 'Douleur, crevasse ou doute', why: 'Succion, freins et positions.' },
+      { role: 'L’Ostéopathe périnatal', when: '3 à 6 semaines', why: 'Bassin, sacrum, diaphragme.' },
+      { role: 'La Kinésithérapeute', when: '6 à 8 semaines', why: 'Pelvi-périnéologie et cicatrices.' },
+      { role: 'L’Accompagnante en périnatalité', when: 'Dès les 1ers jours', why: 'Relais pratique, massages, Rebozo.' },
+      { role: 'Le/La Psychologue / PMI', when: 'Tristesse ou anxiété > 2 sem.', why: 'Écoute spécialisée.' }
     ];
 
     const BIRTH_KITS = [
-      { id: 'kit_soins', title: 'Pack Soins Corporels', desc: 'Pour honorer le corps de la mère.', items: ['Massages post-nataux', 'Soin Rebozo', 'Calendula Bio'] }
+      { id: 'kit_soins', title: 'Pack Soins Corporels & Récupération de la Mère', desc: 'Pour honorer le corps.', items: ['3 massages post-nataux', '1 soin Rebozo', '1 ostéo', 'Calendula Bio'] },
+      { id: 'kit_hemorragie', title: 'Trousse Récupération & Reminéralisation', desc: 'Réserves minérales.', items: ['Quinton 9 ‰', 'Tisane complète', 'Fer bisglycinate', 'Oméga-3'] },
+      { id: 'kit_thyroide', title: 'Trousse Énergie de fond, Thyroïde & Sérénité', desc: 'Soutien nerveux & thyroïdien.', items: ['Tartare d’algues 30 %', 'Noix du Brésil', 'Magnésium', 'Fleurs de Bach'] }
     ];
 
-    // =========================================================================
-    // 2. ÉTAT & PERSISTANCE
-    // =========================================================================
     const STORAGE_KEY = 'moisdor_herbier_state_v3';
     const TRIAL_KEY = 'moisdor_trial_start';
     const TRIAL_DURATION_MS = 72 * 60 * 60 * 1000;
     const VALID_CODES = ['MOISDOR2026', 'TERRALAME', 'CADEAU1AN'];
-
     function getDefaultBirthDate() { const d = new Date(); d.setDate(d.getDate() - 12); return d.toISOString().split('T')[0]; }
 
     let appState = {
@@ -1130,70 +1031,20 @@
       customRemedies: []
     };
 
-    function initTrialTimestamp() {
-      try {
-        let start = localStorage.getItem(TRIAL_KEY);
-        if (!start) { start = Date.now().toString(); localStorage.setItem(TRIAL_KEY, start); }
-        return parseInt(start, 10);
-      } catch (e) { return Date.now(); }
-    }
-
-    function getTrialStatus() {
-      const startMs = initTrialTimestamp();
-      const remainingMs = Math.max(0, TRIAL_DURATION_MS - (Date.now() - startMs));
-      const isTrialActive = remainingMs > 0;
-      const remHoursTotal = Math.floor(remainingMs / (1000 * 60 * 60));
-      const days = Math.floor(remHoursTotal / 24), hours = remHoursTotal % 24, mins = Math.floor((remainingMs % (1000 * 60 * 60)) / (1000 * 60));
-      const label = days > 0 ? `${days}j ${hours}h restants` : (hours > 0 ? `${hours}h ${mins}min restantes` : (mins > 0 ? `${mins} min restantes` : 'Expiré'));
-      return { isTrialActive, remainingMs, label };
-    }
-
+    function initTrialTimestamp() { try { let s = localStorage.getItem(TRIAL_KEY); if (!s) { s = Date.now().toString(); localStorage.setItem(TRIAL_KEY, s); } return parseInt(s, 10); } catch (e) { return Date.now(); } }
+    function getTrialStatus() { const r = Math.max(0, TRIAL_DURATION_MS - (Date.now() - initTrialTimestamp())); const h = Math.floor(r / 3600000); const d = Math.floor(h / 24), hr = h % 24, m = Math.floor((r % 3600000) / 60000); return { isTrialActive: r > 0, label: d > 0 ? `${d}j ${hr}h restants` : (hr > 0 ? `${hr}h ${m}min restantes` : (m > 0 ? `${m} min restantes` : 'Expiré')) }; }
     function isPassValid() { return appState.pass.active && (!appState.pass.expiresAt || new Date(appState.pass.expiresAt) > new Date()); }
     function hasFullContentAccess() { return isPassValid() || getTrialStatus().isTrialActive; }
-
-    function loadState() {
-      initTrialTimestamp();
-      try {
-        const saved = localStorage.getItem(STORAGE_KEY);
-        if (saved) {
-          const parsed = JSON.parse(saved);
-          appState = { ...appState, ...parsed, pass: { ...appState.pass, ...(parsed.pass || {}) }, profile: { ...appState.profile, ...(parsed.profile || {}) }, form: { ...appState.form, ...(parsed.form || {}) } };
-        }
-      } catch (e) {}
-    }
-
+    function loadState() { initTrialTimestamp(); try { const s = localStorage.getItem(STORAGE_KEY); if (s) { const p = JSON.parse(s); appState = { ...appState, ...p, pass: { ...appState.pass, ...(p.pass || {}) }, profile: { ...appState.profile, ...(p.profile || {}) }, form: { ...appState.form, ...(p.form || {}) } }; } } catch (e) {} }
     function saveState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appState)); } catch (e) {} }
 
-    function openPassModal() {
-      const passOk = isPassValid(), trial = getTrialStatus(), banner = document.getElementById('pass-status-banner');
-      if (passOk) banner.innerHTML = `<div class="font-bold text-sage-dark">Pass 1 an actif</div>`;
-      else if (trial.isTrialActive) banner.innerHTML = `<div class="font-bold text-ochre-dark">Essai actif : ${trial.label}</div>`;
-      else banner.innerHTML = `<div class="font-bold text-terracotta-dark">Essai terminé</div>`;
-      document.getElementById('pass-modal').classList.remove('hidden');
-    }
+    function openPassModal() { const b = document.getElementById('pass-status-banner'); b.innerHTML = isPassValid() ? `<div class="font-bold text-sage-dark">Pass 1 an actif</div>` : (getTrialStatus().isTrialActive ? `<div class="font-bold text-ochre-dark">Essai actif : ${getTrialStatus().label}</div>` : `<div class="font-bold text-terracotta-dark">Essai terminé</div>`); document.getElementById('pass-modal').classList.remove('hidden'); }
     function closePassModal() { document.getElementById('pass-modal').classList.add('hidden'); }
-    function activatePassWithCodeStr(codeStr) {
-      const now = new Date(), exp = new Date(); exp.setDate(now.getDate() + 365);
-      appState.pass = { active: true, activatedAt: now.toISOString(), expiresAt: exp.toISOString(), codeUsed: codeStr };
-      saveState(); refreshAllUI(); switchTab(currentActiveTab);
-    }
-    function activatePassCode() {
-      const raw = (document.getElementById('pass-code-input').value || '').trim().toUpperCase();
-      if (!VALID_CODES.includes(raw) && raw.length < 5) { showToast('Code non reconnu.'); return; }
-      activatePassWithCodeStr(raw); closePassModal(); showToast('Pass activé !');
-    }
-    function activatePassFromWall() {
-      const raw = (document.getElementById('wall-code-input').value || '').trim().toUpperCase();
-      if (!VALID_CODES.includes(raw) && raw.length < 5) { showToast('Code non reconnu.'); return; }
-      activatePassWithCodeStr(raw); showToast('Pass activé !');
-    }
-    function simulateTrialState(mode) {
-      appState.pass.active = false;
-      localStorage.setItem(TRIAL_KEY, mode === 'reset' ? Date.now().toString() : (Date.now() - (TRIAL_DURATION_MS + 60000)).toString());
-      saveState(); refreshAllUI(); switchTab('bilan');
-    }
+    function activatePassWithCodeStr(c) { const now = new Date(), exp = new Date(); exp.setDate(now.getDate() + 365); appState.pass = { active: true, activatedAt: now.toISOString(), expiresAt: exp.toISOString(), codeUsed: c }; saveState(); refreshAllUI(); switchTab(currentActiveTab); }
+    function activatePassCode() { const raw = (document.getElementById('pass-code-input').value || '').trim().toUpperCase(); if (!VALID_CODES.includes(raw) && raw.length < 5) { showToast('Code non reconnu.'); return; } activatePassWithCodeStr(raw); closePassModal(); showToast('Pass activé !'); }
+    function activatePassFromWall() { const raw = (document.getElementById('wall-code-input').value || '').trim().toUpperCase(); if (!VALID_CODES.includes(raw) && raw.length < 5) { showToast('Code non reconnu.'); return; } activatePassWithCodeStr(raw); showToast('Pass activé !'); }
+    function simulateTrialState(mode) { appState.pass.active = false; localStorage.setItem(TRIAL_KEY, mode === 'reset' ? Date.now().toString() : (Date.now() - (TRIAL_DURATION_MS + 60000)).toString()); saveState(); refreshAllUI(); switchTab('bilan'); }
 
-    // Respiration
     const BREATH_MODES = {
       coherence: { name: 'Cohérence cardiaque', desc: '5s / 5s', phases: [{ label: 'Inspirez...', duration: 5, scale: 1.04, bg: 'rgba(95, 113, 97, 0.28)', tone: 392.0 }, { label: 'Expirez...', duration: 5, scale: 0.60, bg: 'rgba(184, 93, 67, 0.18)', tone: 261.63 }] },
       apaisement: { name: 'Apaisement', desc: '4s / 6s', phases: [{ label: 'Inspirez...', duration: 4, scale: 1.04, bg: 'rgba(95, 113, 97, 0.28)', tone: 392.0 }, { label: 'Expirez...', duration: 6, scale: 0.60, bg: 'rgba(184, 93, 67, 0.18)', tone: 261.63 }] },
@@ -1202,59 +1053,38 @@
     };
     let breathState = { mode: 'coherence', running: false, remainingSeconds: 180, phaseIndex: -1, phaseRemaining: 0, soundEnabled: true, intervalId: null };
     let audioCtx = null;
-    function playSoftTone(freq) {
-      if (!breathState.soundEnabled) return;
-      try {
-        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-        if (audioCtx.state === 'suspended') audioCtx.resume();
-        const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
-        osc.frequency.setValueAtTime(freq || 329.63, audioCtx.currentTime);
-        gain.gain.setValueAtTime(0.04, audioCtx.currentTime);
-        gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.9);
-        osc.connect(gain); gain.connect(audioCtx.destination); osc.start(); osc.stop(audioCtx.currentTime + 0.95);
-      } catch (e) {}
-    }
+    function playSoftTone(f) { if (!breathState.soundEnabled) return; try { if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)(); if (audioCtx.state === 'suspended') audioCtx.resume(); const o = audioCtx.createOscillator(), g = audioCtx.createGain(); o.frequency.setValueAtTime(f || 329.63, audioCtx.currentTime); g.gain.setValueAtTime(0.04, audioCtx.currentTime); g.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.9); o.connect(g); g.connect(audioCtx.destination); o.start(); o.stop(audioCtx.currentTime + 0.95); } catch (e) {} }
     function toggleBreathSound() { breathState.soundEnabled = !breathState.soundEnabled; document.getElementById('breath-sound-text').textContent = breathState.soundEnabled ? 'Gong : Oui' : 'Gong : Non'; }
     function selectBreathMode(k) { breathState.mode = k; document.getElementById('breath-instruction').textContent = BREATH_MODES[k].desc; if (breathState.running) resetBreathing(); }
-    function formatSeconds(s) { return `${Math.floor(s / 60)}:${s % 60 < 10 ? '0' : ''}${s % 60}`; }
-    function advanceBreathPhase() {
-      const phases = BREATH_MODES[breathState.mode].phases;
-      breathState.phaseIndex = (breathState.phaseIndex + 1) % phases.length;
-      const p = phases[breathState.phaseIndex]; breathState.phaseRemaining = p.duration;
-      const c = document.getElementById('breath-circle');
-      document.getElementById('breath-phase-label').textContent = p.label; document.getElementById('breath-phase-sec').textContent = p.duration + 's';
-      c.style.transitionDuration = (p.duration * 1000) + 'ms'; c.style.transform = `scale(${p.scale})`; c.style.backgroundColor = p.bg; playSoftTone(p.tone);
-    }
-    function toggleBreathing() {
-      const btn = document.getElementById('breath-start-btn');
-      if (breathState.running) { breathState.running = false; clearInterval(breathState.intervalId); btn.textContent = 'Reprendre'; return; }
-      breathState.running = true; btn.textContent = 'Pause'; if (breathState.phaseIndex === -1) advanceBreathPhase();
-      breathState.intervalId = setInterval(() => {
-        breathState.remainingSeconds--; breathState.phaseRemaining--;
-        if (breathState.remainingSeconds <= 0) { resetBreathing(); return; }
-        if (breathState.phaseRemaining <= 0) advanceBreathPhase(); else document.getElementById('breath-phase-sec').textContent = breathState.phaseRemaining + 's';
-      }, 1000);
-    }
-    function resetBreathing() {
-      breathState.running = false; clearInterval(breathState.intervalId); breathState.remainingSeconds = 180; breathState.phaseIndex = -1;
-      document.getElementById('breath-phase-label').textContent = 'Prête à respirer'; document.getElementById('breath-phase-sec').textContent = '3:00'; document.getElementById('breath-start-btn').textContent = 'Démarrer (3 min)';
-    }
+    function advanceBreathPhase() { const p = BREATH_MODES[breathState.mode].phases; breathState.phaseIndex = (breathState.phaseIndex + 1) % p.length; const ph = p[breathState.phaseIndex]; breathState.phaseRemaining = ph.duration; const c = document.getElementById('breath-circle'); document.getElementById('breath-phase-label').textContent = ph.label; document.getElementById('breath-phase-sec').textContent = ph.duration + 's'; c.style.transitionDuration = (ph.duration * 1000) + 'ms'; c.style.transform = `scale(${ph.scale})`; c.style.backgroundColor = ph.bg; playSoftTone(ph.tone); }
+    function toggleBreathing() { const btn = document.getElementById('breath-start-btn'); if (breathState.running) { breathState.running = false; clearInterval(breathState.intervalId); btn.textContent = 'Reprendre'; return; } breathState.running = true; btn.textContent = 'Pause'; if (breathState.phaseIndex === -1) advanceBreathPhase(); breathState.intervalId = setInterval(() => { breathState.remainingSeconds--; breathState.phaseRemaining--; if (breathState.remainingSeconds <= 0) { resetBreathing(); return; } if (breathState.phaseRemaining <= 0) advanceBreathPhase(); else document.getElementById('breath-phase-sec').textContent = breathState.phaseRemaining + 's'; }, 1000); }
+    function resetBreathing() { breathState.running = false; clearInterval(breathState.intervalId); breathState.remainingSeconds = 180; breathState.phaseIndex = -1; document.getElementById('breath-phase-label').textContent = 'Prête à respirer'; document.getElementById('breath-phase-sec').textContent = '3:00'; document.getElementById('breath-start-btn').textContent = 'Démarrer (3 min)'; }
     function openBreathingDirect() { if (!hasFullContentAccess()) { openPassModal(); return; } switchTab('bilan'); if (!breathState.running) toggleBreathing(); }
     function launchHypopressiveTimer() { if (!hasFullContentAccess()) { openPassModal(); return; } switchTab('bilan'); selectBreathMode('hypopressive'); if (!breathState.running) toggleBreathing(); }
 
-    // Questionnaire & pistes
-    const FATIGUE_TYPES = [{ id: 'fatigue_sang', label: 'Fatigue après pertes de sang' }, { id: 'fatigue_muscu_psy', label: 'Faiblesse musculaire + psychique' }];
-    const EMOTION_CHOICES = [{ id: 'sereine', label: 'Sereine', desc: 'Calme' }, { id: 'baby_blues', label: 'Baby-blues', desc: 'Larmes faciles' }, { id: 'charge_mentale', label: 'Charge mentale', desc: 'Besoin de relais' }, { id: 'tristesse_persistante', label: 'Tristesse > 2 sem.', desc: 'Alerte', alert: true }];
+    const FATIGUE_TYPES = [{ id: 'fatigue_sang', label: 'Fatigue après pertes de sang importantes' }, { id: 'fatigue_muscu_psy', label: 'Faiblesse musculaire + fatigue psychique' }, { id: 'fatigue_indifference', label: 'Épuisement général avec indifférence' }];
+    const EMOTION_CHOICES = [
+      { id: 'sereine', label: 'Sereine / Apaisée', desc: 'Équilibre calme' },
+      { id: 'charge_mentale', label: 'Charge mentale / Pas à la hauteur', desc: 'Elm, Larch' },
+      { id: 'baby_blues', label: 'Hypersensibilité / Baby-blues', desc: 'J3–J15' },
+      { id: 'ventre_vide', label: 'Syndrome du « ventre vide »', desc: 'Actaea racemosa' },
+      { id: 'pleurs_page', label: 'Pleurs / Hyperprotection', desc: 'Pulsatilla' },
+      { id: 'inquietude_bebe', label: 'Inquiétude excessive pour bébé', desc: 'Red Chestnut' },
+      { id: 'repli_delaissee', label: 'Repli sur soi / Délaissée', desc: 'Staphysagria' },
+      { id: 'anxiete', label: 'Anxiété / Trac', desc: 'Gelsemium' },
+      { id: 'tristesse_persistante', label: 'Tristesse persistante (> 2 sem.)', desc: 'Alerte', alert: true }
+    ];
     const SLEEP_CHOICES = [{ id: 'reparateur', label: 'Réparateur' }, { id: 'fragmente', label: 'Fragmenté' }, { id: 'nuit_blanche', label: 'Nuit blanche' }];
     const SYMPTOM_GROUPS = [
-      { title: 'Saignements', items: [{ id: 'lochies_normales', label: 'Lochies normales' }, { id: 'saignements_abondants', label: 'Saignements abondants', alert: true }, { id: 'retour_couches', label: 'Retour de couches' }] },
-      { title: 'Poitrine', items: [{ id: 'mastite_suspicion', label: 'Suspicion mastite', alert: true }, { id: 'crevasse_ouverte', label: 'Crevasse ouverte' }, { id: 'baisse_lait', label: 'Baisse lactation' }] },
-      { title: 'Périnée & Bassin', items: [{ id: 'tranchee_crampoide', label: 'Tranchées' }, { id: 'pesanteur', label: 'Pesanteur pelvienne' }, { id: 'douleur_cicatrice', label: 'Cicatrice' }] }
+      { title: 'Saignements & Lochies', items: [{ id: 'lochies_normales', label: 'Lochies normales' }, { id: 'saignements_abondants', label: 'Saignements abondants', alert: true }, { id: 'retour_couches', label: 'Retour de couches' }] },
+      { title: 'Poitrine & Allaitement', items: [{ id: 'mastite_suspicion', label: 'Suspicion mastite', alert: true }, { id: 'engorgement_froid', label: 'Engorgement (froid)' }, { id: 'engorgement_dur', label: 'Engorgement (dur)' }, { id: 'crevasse_legere', label: 'Crevasse légère' }, { id: 'crevasse_ouverte', label: 'Crevasse ouverte' }, { id: 'baisse_lait', label: 'Baisse lactation' }, { id: 'sevrage_souhaite', label: 'Sevrage souhaité' }] },
+      { title: 'Tranchées, Périnée & Cicatrice', items: [{ id: 'tranchee_crampoide', label: 'Tranchées crampoïdes' }, { id: 'tranchee_brusque', label: 'Tranchées brusques' }, { id: 'pesanteur', label: 'Pesanteur pelvienne' }, { id: 'douleur_cicatrice', label: 'Douleur cicatrice' }, { id: 'ecchymose_bassin', label: 'Ecchymoses bassin' }, { id: 'oedeme_vulvaire', label: 'Œdème vulvaire' }] },
+      { title: 'Digestion & Énergie', items: [{ id: 'constipation', label: 'Constipation' }, { id: 'hemorroides', label: 'Hémorroïdes' }, { id: 'fatigue_thyroide', label: 'Frilosité / Thyroïde' }] }
     ];
 
     function updateEnergyLabel(val) { appState.form.energy = parseInt(val, 10); document.getElementById('energy-label').textContent = `${appState.form.energy} / 5`; generateRecommendations(); }
     function toggleFatigueType(id) { const a = appState.form.fatigueTypes; const i = a.indexOf(id); if (i > -1) a.splice(i, 1); else a.push(id); renderCheckinControls(); generateRecommendations(); }
-    function toggleEmotion(id) { appState.form.emotions = [id]; renderCheckinControls(); generateRecommendations(); }
+    function toggleEmotion(id) { const a = appState.form.emotions; const i = a.indexOf(id); if (i > -1) a.splice(i, 1); else { if (id === 'sereine') appState.form.emotions = ['sereine']; else { appState.form.emotions = a.filter(e => e !== 'sereine'); appState.form.emotions.push(id); } } renderCheckinControls(); generateRecommendations(); }
     function selectSleep(id) { appState.form.sleep = id; renderCheckinControls(); generateRecommendations(); }
     function toggleSymptom(id) { const a = appState.form.symptoms; const i = a.indexOf(id); if (i > -1) a.splice(i, 1); else a.push(id); renderCheckinControls(); generateRecommendations(); }
 
@@ -1266,13 +1096,19 @@
       const syms = appState.form.symptoms;
       document.getElementById('hemorragie-alert').classList.toggle('hidden', !syms.includes('saignements_abondants'));
       document.getElementById('mastite-alert').classList.toggle('hidden', !syms.includes('mastite_suspicion'));
-      document.getElementById('tranchees-alert').classList.toggle('hidden', !syms.includes('tranchee_crampoide'));
+      document.getElementById('tranchees-alert').classList.toggle('hidden', !(syms.includes('tranchee_crampoide') || syms.includes('tranchee_brusque')));
       document.getElementById('tristesse-alert').classList.toggle('hidden', !appState.form.emotions.includes('tristesse_persistante'));
       document.getElementById('retour-couches-info').classList.toggle('hidden', !syms.includes('retour_couches'));
     }
 
     function generateRecommendations() {
-      const recs = [{ tag: 'Socle du Mois d’Or', title: 'Tisane complète, repos & respiration', body: 'Privilégiez des plats chauds, l’hydratation tiède et vos repères de l’onglet Répertoire.' + NOTE_PRECAUTION }];
+      const p = appState.profile, f = appState.form, syms = f.symptoms, emos = f.emotions, fts = f.fatigueTypes || [];
+      const recs = [];
+      if (fts.length || syms.includes('saignements_abondants')) recs.push({ tag: 'Fatigue & Récupération', title: 'Fer bisglycinate, Quinton isotonique & Ortie', body: (p.hta ? 'Privilégier Quinton ISOTONIQUE (9 ‰) après accord médical.' : 'Quinton isotonique, fer bisglycinate + vitamine C, tisane d’ortie.') + NOTE_PRECAUTION });
+      if (syms.includes('tranchee_crampoide') || syms.includes('tranchee_brusque')) recs.push({ tag: 'Tranchées', title: 'Tisane apaisante & Homéopathie ciblée', body: (p.hormono ? 'Framboisier & mélisse.' : 'Matricaire, lavande & alchémille.') + NOTE_PRECAUTION });
+      if (p.delivery === 'cesarienne' || syms.includes('douleur_cicatrice')) recs.push({ tag: 'Cicatrisation', title: 'Protocole cicatrice & Staphysagria 9 CH', body: 'Garder propre et sèche jusqu’à fermeture, puis Calendula ou Rose musquée Bio.' + NOTE_PRECAUTION });
+      if (emos.some(e => e !== 'sereine')) recs.push({ tag: 'Émotions', title: 'Fleurs de Bach sans alcool & Cohérence cardiaque', body: 'Star of Bethlehem, Walnut et cohérence cardiaque 3 min.' + NOTE_PRECAUTION });
+      if (!recs.length) recs.push({ tag: 'Socle du Mois d’Or', title: 'Tisane complète, assiette chaude & repos', body: 'Hydratation tiède, repas chauds et 5 min allongée.' });
       document.getElementById('floating-recs-count').textContent = `${recs.length} piste personnalisée`;
       document.getElementById('recommendations-list').innerHTML = recs.map(r => `<article class="apothecary-card p-4 space-y-2"><span class="kicker text-terracotta-dark">${r.tag}</span><h4 class="font-editorial text-lg font-bold text-sepia">${r.title}</h4><p class="text-xs text-sepia whitespace-pre-line">${r.body}</p></article>`).join('');
     }
@@ -1281,7 +1117,6 @@
     function scrollToRecommendations() { document.getElementById('recommendations-section')?.scrollIntoView({ behavior: 'smooth' }); }
     function shareDailyNeedsToPartner() { shareTextToCloseOne('Ma fiche Mois d’Or du jour : besoin de repos, d’un plat chaud et d’un relais doux.'); }
 
-    // Répertoire
     let currentRemedyCategory = 'all';
     function setRemedyFilter(cat) { currentRemedyCategory = cat; renderRemedies(); }
     function evaluateRemedySafety(item) {
@@ -1292,34 +1127,23 @@
     }
     function renderRemedies() {
       const q = (document.getElementById('remedy-search')?.value || '').toLowerCase().trim();
-      const list = BASE_REMEDIES.filter(i => (currentRemedyCategory === 'all' || (currentRemedyCategory === 'bf_ok' ? i.breastfeedingStatus === 'compatible' : i.category === currentRemedyCategory)) && (!q || i.name.toLowerCase().includes(q)));
-      document.getElementById('remedies-list').innerHTML = list.map(i => {
-        const s = evaluateRemedySafety(i);
-        return `<article class="apothecary-card p-4 space-y-2"><div class="flex justify-between gap-2"><h3 class="font-editorial text-lg font-bold text-sepia">${i.name}</h3><span class="px-2.5 py-0.5 rounded-full border text-[11px] font-semibold ${s.style}">${s.badge}</span></div><p class="text-xs text-taupe italic">${i.latin}</p><p class="text-xs text-sepia whitespace-pre-line">${i.dosage}</p></article>`;
-      }).join('');
+      const all = [...BASE_REMEDIES, ...appState.customRemedies];
+      const list = all.filter(i => (currentRemedyCategory === 'all' || (currentRemedyCategory === 'bf_ok' ? i.breastfeedingStatus === 'compatible' : i.category === currentRemedyCategory)) && (!q || i.name.toLowerCase().includes(q) || i.latin.toLowerCase().includes(q)));
+      document.getElementById('remedies-list').innerHTML = list.map(i => { const s = evaluateRemedySafety(i); return `<article class="apothecary-card p-4 space-y-2"><div class="flex justify-between gap-2"><h3 class="font-editorial text-lg font-bold text-sepia">${i.name}</h3><span class="px-2.5 py-0.5 rounded-full border text-[11px] font-semibold ${s.style}">${s.badge}</span></div><p class="text-xs text-taupe italic">${i.latin}</p><p class="text-xs text-sepia whitespace-pre-line">${i.dosage}</p></article>`; }).join('');
     }
-
     function renderRecipes() {
       document.getElementById('recipes-list').innerHTML = RECIPES_DATA.map(r => `<article class="apothecary-card p-4 space-y-2"><h3 class="font-editorial text-lg font-bold text-sepia">${r.title}</h3><p class="text-xs text-terracotta-dark">${r.benefit}</p><p class="text-xs text-sepia">${r.steps}</p></article>`).join('');
       document.getElementById('kits-list').innerHTML = BIRTH_KITS.map(k => `<div class="p-3 rounded-[8px] bg-cotton border border-borderline"><h3 class="font-editorial text-base font-bold text-sepia">${k.title}</h3><p class="text-xs text-taupe">${k.items.join(' • ')}</p></div>`).join('');
     }
-
     function getPostpartumDays() { if (!appState.profile.birthDate) return 12; const d = Math.floor((new Date() - new Date(appState.profile.birthDate)) / 86400000); return d >= 0 ? d : 0; }
     function renderParcours() {
       const days = getPostpartumDays();
       document.getElementById('timeline-list').innerHTML = TIMELINE_STAGES.map(s => `<div class="p-3 rounded-[8px] border ${days >= s.range[0] && days <= s.range[1] ? 'bg-terracotta-tint/70 border-terracotta' : 'bg-cotton border-borderline'}"><h3 class="font-editorial text-base font-bold text-sepia">${s.label}</h3><p class="text-xs text-sepia mt-1">${s.desc}</p></div>`).join('');
       document.getElementById('practitioners-guide').innerHTML = PRACTITIONERS_GUIDE.map(p => `<div class="p-3 rounded-[8px] bg-cotton border border-borderline"><h3 class="font-editorial text-base font-bold text-sepia">${p.role}</h3><p class="text-xs text-taupe">${p.when} — ${p.why}</p></div>`).join('');
     }
-
-    function renderPersonalContacts() {
-      document.getElementById('personal-contacts-list').innerHTML = appState.contacts.map((ct, idx) => `<div class="p-3 rounded-[8px] bg-parchment border border-borderline flex justify-between items-center text-xs"><div><strong>${ct.role}</strong> ${ct.name ? '— ' + ct.name : ''}</div><button onclick="removePersonalContact(${idx})" class="text-taupe">Suppr.</button></div>`).join('');
-    }
-    function addPersonalContact() {
-      const role = document.getElementById('contact-role').value.trim(), name = document.getElementById('contact-name').value.trim(), phone = document.getElementById('contact-phone').value.trim();
-      if (!role && !name) return; appState.contacts.push({ role: role || 'Praticien', name, phone }); saveState(); renderPersonalContacts(); showToast('Contact ajouté.');
-    }
+    function renderPersonalContacts() { document.getElementById('personal-contacts-list').innerHTML = appState.contacts.map((ct, idx) => `<div class="p-3 rounded-[8px] bg-parchment border border-borderline flex justify-between items-center text-xs"><div><strong>${ct.role}</strong> ${ct.name ? '— ' + ct.name : ''}</div><button onclick="removePersonalContact(${idx})" class="text-taupe">Suppr.</button></div>`).join(''); }
+    function addPersonalContact() { const role = document.getElementById('contact-role').value.trim(), name = document.getElementById('contact-name').value.trim(), phone = document.getElementById('contact-phone').value.trim(); if (!role && !name) return; appState.contacts.push({ role: role || 'Praticien', name, phone }); saveState(); renderPersonalContacts(); showToast('Contact ajouté.'); }
     function removePersonalContact(i) { appState.contacts.splice(i, 1); saveState(); renderPersonalContacts(); }
-
     function renderCarnet() {
       renderPersonalContacts();
       document.getElementById('energy-chart').innerHTML = appState.history.slice(-7).map(h => `<div class="flex-1 flex flex-col items-center justify-end h-full"><span class="text-[10px] font-bold">${h.energy}/5</span><div class="w-5 rounded-t bg-sage" style="height:${(h.energy / 5) * 100}%"></div><span class="text-[10px] text-taupe">${h.date}</span></div>`).join('');
@@ -1328,21 +1152,19 @@
       document.getElementById('prof-feeding').value = appState.profile.feeding;
       document.getElementById('prof-delivery').value = appState.profile.delivery;
     }
-
     function copyPractitionerSummary() { copyToClipboard('Bilan Mois d’Or J+' + getPostpartumDays(), 'Bilan copié.'); }
     function toggleDemoMenu() { document.getElementById('demo-menu').classList.toggle('hidden'); }
     function applyDemoProfile(t) { document.getElementById('demo-menu').classList.add('hidden'); appState.profile.delivery = t === 'cesarienne' ? 'cesarienne' : 'voie_basse'; appState.profile.hormono = t === 'hormono'; appState.profile.hta = t === 'hemorragie_hta'; saveState(); refreshAllUI(); showToast('Profil test activé.'); }
     function updateProfileFromForm() { appState.profile.birthDate = document.getElementById('prof-birth-date').value; appState.profile.feeding = document.getElementById('prof-feeding').value; appState.profile.delivery = document.getElementById('prof-delivery').value; appState.profile.hormono = document.getElementById('prof-hormono').checked; appState.profile.hta = document.getElementById('prof-hta').checked; appState.profile.anticoag = document.getElementById('prof-anticoag').checked; appState.profile.thyroide = document.getElementById('prof-thyroide').checked; saveState(); refreshAllUI(); }
+    function toggleStudioForm() { document.getElementById('studio-form').classList.toggle('hidden'); }
+    function saveCustomRemedy() { const name = document.getElementById('st-name').value.trim(), dosage = document.getElementById('st-dosage').value.trim(); if (!name || !dosage) return; appState.customRemedies.unshift({ id: 'custom_' + Date.now(), name, latin: document.getElementById('st-latin').value.trim() || 'Ajout', category: document.getElementById('st-cat').value, breastfeedingStatus: document.getElementById('st-bf').value, dosage: dosage + NOTE_PRECAUTION, contraTags: [] }); document.getElementById('studio-form').classList.add('hidden'); saveState(); renderRemedies(); showToast('Fiche ajoutée.'); }
     function exportFullBackup() { const a = document.createElement('a'); a.href = 'data:text/json;charset=utf-8,' + encodeURIComponent(JSON.stringify(appState)); a.download = 'moisdor-carnet.json'; a.click(); }
     function importFullBackup(e) { const f = e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = ev => { appState = { ...appState, ...JSON.parse(ev.target.result) }; saveState(); refreshAllUI(); }; r.readAsText(f); }
 
     let currentActiveTab = 'bilan';
     function switchTab(tabName, scrollTargetId) {
       currentActiveTab = tabName;
-      ['bilan', 'parcours', 'plantes', 'recettes', 'carnet'].forEach(t => {
-        document.getElementById('tab-' + t).classList.add('hidden');
-        const b = document.getElementById('nav-' + t); b.classList.remove('text-terracotta-dark', 'bg-terracotta-tint', 'font-semibold'); b.classList.add('text-taupe');
-      });
+      ['bilan', 'parcours', 'plantes', 'recettes', 'carnet'].forEach(t => { document.getElementById('tab-' + t).classList.add('hidden'); const b = document.getElementById('nav-' + t); b.classList.remove('text-terracotta-dark', 'bg-terracotta-tint', 'font-semibold'); b.classList.add('text-taupe'); });
       const act = document.getElementById('nav-' + tabName); act.classList.remove('text-taupe'); act.classList.add('text-terracotta-dark', 'bg-terracotta-tint', 'font-semibold');
       const wall = document.getElementById('trial-expired-wall'), main = document.getElementById('main-tabs-container');
       if (!hasFullContentAccess() && tabName !== 'carnet') { main.classList.add('hidden'); wall.classList.remove('hidden'); return; }
@@ -1354,17 +1176,7 @@
     function shareTextToCloseOne(text) { if (navigator.share) navigator.share({ title: 'Mois d’Or', text }).catch(() => {}); else copyToClipboard(text, 'Message copié.'); }
     function showToast(msg) { const b = document.getElementById('toast-box'); document.getElementById('toast-message').textContent = msg; b.classList.remove('hidden'); setTimeout(hideToast, 3500); }
     function hideToast() { document.getElementById('toast-box').classList.add('hidden'); }
-
-    function updateHeaderSummary() {
-      const days = getPostpartumDays(), passOk = isPassValid(), trial = getTrialStatus();
-      document.getElementById('header-postpartum-day').textContent = `Jour ${days} — Le Mois d’Or`;
-      const badge = document.getElementById('pass-header-badge'), strip = document.getElementById('discovery-strip');
-      if (passOk) { badge.textContent = 'Pass 1 an actif'; strip.classList.add('hidden'); }
-      else if (trial.isTrialActive) { badge.textContent = `Essai libre : ${trial.label}`; document.getElementById('discovery-count-label').textContent = trial.label; }
-      else { badge.textContent = 'Essai terminé • Pass 14 €'; strip.classList.add('hidden'); }
-      document.getElementById('profile-summary-text').textContent = `Profil : ${appState.profile.feeding.replace('_', ' ')} • ${appState.profile.delivery === 'cesarienne' ? 'Césarienne' : 'Voie basse'}`;
-    }
-
+    function updateHeaderSummary() { const days = getPostpartumDays(), passOk = isPassValid(), trial = getTrialStatus(); document.getElementById('header-postpartum-day').textContent = `Jour ${days} — Le Mois d’Or`; const badge = document.getElementById('pass-header-badge'), strip = document.getElementById('discovery-strip'); if (passOk) { badge.textContent = 'Pass 1 an actif'; strip.classList.add('hidden'); } else if (trial.isTrialActive) { badge.textContent = `Essai libre : ${trial.label}`; document.getElementById('discovery-count-label').textContent = trial.label; } else { badge.textContent = 'Essai terminé • Pass 14 €'; strip.classList.add('hidden'); } document.getElementById('profile-summary-text').textContent = `Profil : ${appState.profile.feeding.replace('_', ' ')} • ${appState.profile.delivery === 'cesarienne' ? 'Césarienne' : 'Voie basse'}`; }
     function refreshAllUI() { updateHeaderSummary(); document.getElementById('energy-range').value = appState.form.energy; updateEnergyLabel(appState.form.energy); renderCheckinControls(); generateRecommendations(); renderParcours(); renderRemedies(); renderRecipes(); renderCarnet(); }
     window.addEventListener('DOMContentLoaded', () => { loadState(); refreshAllUI(); switchTab('bilan'); maybeShowWelcomeOnFirstVisit(); });
   </script>
